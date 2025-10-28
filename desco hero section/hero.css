@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  /* font-size: 100%;
+  font: inherit;
+  vertical-align: baseline; */
+  box-sizing: border-box; /* Important for consistent box model */
+}
+#top-bar {
+  background-color: rgb(213, 48, 48);
+  color: transparent;
+  height: 4px;
+}
+#top-bar-bengla {
+  background-color: rgb(213, 48, 48);
+  color: white;
+  font-size: 12px;
+  padding: 5px;
+  position: fixed;
+  left: 700px;
+  border-radius: 0 0 8px 8px;
+}
+#top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgb(67, 67, 171);
+  font-size: x-large;
+  line-height: 26px;
+  background-image: url(./bgpattern.png);
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-size: cover; /* Covers the entire element, maintaining aspect ratio */
+  background-position: center; /* Centers the image */
+  padding: 22px;
+}
+#top img {
+  object-fit: contain;
+  height: 100%;
+}
+#nav {
+  background-color: rgb(213, 48, 48);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+}
+#nav li {
+  list-style-type: none;
+}
+#nav-left {
+  width: 65%;
+  display: flex;
+  justify-content: space-around;
+}
+#nav-right {
+  width: 25%;
+  display: flex;
+  justify-content: space-around;
+}
+#nav-right button {
+  border-radius: 30px;
+  border: none;
+  padding: 8px 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+#hero {
+  padding: 100px 50px;
+  background-image: linear-gradient(to right, rgb(67, 67, 171), transparent),url("./bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-position: center; 
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#hero a {
+  color: white;
+  text-decoration: none;
+}
+#hero a :hover {
+  text-decoration: underline;
+}
+#hero-title {
+  color: white;
+  font-size: 75px;
+}
+#hero-describtion {
+  font-size: 28px;
+}
+#hero-button {
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: rgb(213, 48, 48);
+  margin-bottom: 16px;
+}
